@@ -16,6 +16,7 @@ import 'react-lazy-load-image-component/src/effects/blur.css';
 
 // ----------------------------------------------------------------------
 
+import { useEffect } from 'react';
 import PropTypes from 'prop-types';
 import { CacheProvider } from '@emotion/react';
 // next
@@ -40,6 +41,16 @@ export default function MyApp(props) {
   const { Component, pageProps, emotionCache = clientSideEmotionCache } = props;
 
   const getLayout = Component.getLayout ?? ((page) => page);
+
+  useEffect(() => {
+    async function init() {
+      if (process.env.NODE_ENV === 'development') {
+        const { worker } = await import('mocks/browser');
+        await worker.start();
+      }
+    }
+    init();
+  }, []);
 
   return (
     <CacheProvider value={emotionCache}>
