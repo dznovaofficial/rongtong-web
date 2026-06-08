@@ -15,7 +15,7 @@ export default function HomePage() {
   return (
     <>
       <Head>
-        <title>Landing | Rong Tong Auto</title>
+        <title>China New & Used Vehicles Exported Worldwide | Rong Tong Auto</title>
       </Head>
 
       <HomeView />
