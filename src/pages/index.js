@@ -15,7 +15,7 @@ export default function HomePage() {
   return (
     <>
       <Head>
-        <title>The starting point for your next project | ZONE UI</title>
+        <title>Landing | Rong Tong Auto</title>
       </Head>
 
       <HomeView />

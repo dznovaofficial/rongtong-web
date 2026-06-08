@@ -1,8 +1,9 @@
 export { default as HomeHero } from './HomeHero';
 export { default as HomeFAQs } from './HomeFAQs';
-export { default as HomeNewStart } from './HomeNewStart';
-export { default as HomeCombination } from './HomeCombination';
-export { default as HomeForDesigner } from './HomeForDesigner';
-export { default as HomeAdvertisement } from './HomeAdvertisement';
-export { default as HomeFeatureHighlights } from './HomeFeatureHighlights';
-export { default as HomeFlexibleComponents } from './HomeFlexibleComponents';
+export { default as HomeProcess } from './HomeProcess';
+export { default as HomeFeaturedProducts } from './HomeFeaturedProducts';
+export { default as HomeAbout } from './HomeAbout';
+export { default as HomeContact } from './HomeContact';
+export { default as HomeBrands } from './HomeBrands';
+export { default as HomeTestimonial } from './HomeTestimonial';
+export { default as HomeGallery } from './HomeGallery';

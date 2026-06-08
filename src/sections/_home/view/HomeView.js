@@ -1,18 +1,18 @@
-// _mock
-import { _pricingHome } from 'src/_mock';
 // components
 import ScrollProgress from 'src/components/scroll-progress';
+// _mock
+import { _testimonials, _brands, _galleryImgs } from 'src/_mock';
 //
-import PricingHome from '../../pricing/home';
 import {
   HomeHero,
+  HomeProcess,
+  HomeFeaturedProducts,
+  HomeAbout,
   HomeFAQs,
-  HomeNewStart,
-  HomeForDesigner,
-  HomeCombination,
-  HomeAdvertisement,
-  HomeFeatureHighlights,
-  HomeFlexibleComponents,
+  HomeContact,
+  HomeBrands,
+  HomeTestimonial,
+  HomeGallery,
 } from '../components';
 
 // ----------------------------------------------------------------------
@@ -24,21 +24,21 @@ export default function HomeView() {
 
       <HomeHero />
 
-      <HomeNewStart />
+      <HomeBrands brands={_brands} />
 
-      <HomeFlexibleComponents />
+      <HomeAbout />
 
-      <HomeFeatureHighlights />
+      <HomeProcess />
 
-      <HomeForDesigner />
+      <HomeFeaturedProducts />
 
-      <PricingHome plans={_pricingHome} />
+      <HomeTestimonial testimonials={_testimonials} />
+
+      <HomeGallery images={_galleryImgs} />
 
       <HomeFAQs />
 
-      <HomeCombination />
-
-      <HomeAdvertisement />
+      <HomeContact />
     </>
   );
 }
