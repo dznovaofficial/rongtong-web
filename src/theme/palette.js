@@ -18,20 +18,20 @@ const GREY = {
 };
 
 const PRIMARY = {
-  lighter: '#FEE9D1',
-  light: '#FDAB76',
-  main: '#FA541C',
-  dark: '#B3200E',
-  darker: '#770508',
+  lighter: '#d5def6',
+  light: '#819ce4',
+  main: '#214198',
+  dark: '#1b367e',
+  darker: '#09122a',
   contrastText: '#FFFFFF',
 };
 
 const SECONDARY = {
-  lighter: '#E6DBFE',
-  light: '#B195FE',
-  main: '#754FFE',
-  dark: '#4027B6',
-  darker: '#1C0F79',
+  lighter: '#f6edd5',
+  light: '#e4c981',
+  main: '#987821',
+  dark: '#7e631b',
+  darker: '#2a2109',
   contrastText: '#FFFFFF',
 };
 

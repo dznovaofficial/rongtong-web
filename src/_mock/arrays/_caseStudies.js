@@ -76,3 +76,7 @@ export const _caseStudies = [...Array(8)].map((_, index) => ({
     '/assets/images/marketing/marketing_8.jpg',
   ],
 }));
+
+export const _galleryImgs = [...Array(72)].map((_, index) => [
+  `/assets/images/gallery/gallery_${index + 1}.jpg`,
+]);

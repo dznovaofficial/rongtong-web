@@ -22,6 +22,7 @@ import { _socials } from 'src/_mock';
 // components
 import Logo from 'src/components/logo';
 import Iconify from 'src/components/iconify';
+import Image from 'src/components/image';
 //
 import { pageLinks, navConfig } from '../nav/config-navigation';
 import ListDesktop from './ListDesktop';
@@ -58,10 +59,20 @@ export default function Footer() {
 
   const simpleFooter = (
     <Container sx={{ py: 8, textAlign: 'center' }}>
-      <Logo single />
+      <Image
+        alt="RongTong Auto"
+        src="/assets/logo.png"
+        sx={{
+          width: 64,
+          height: 64,
+          textAlign: 'center',
+          mx: 'auto',
+          mb: 1,
+        }}
+      />
 
       <Typography variant="caption" component="div" sx={{ color: 'text.secondary' }}>
-        © 2023. All rights reserved
+        © 2026. All rights reserved
       </Typography>
     </Container>
   );
