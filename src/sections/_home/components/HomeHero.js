@@ -53,8 +53,9 @@ export default function HomeHero() {
             </Typography>
 
             <Typography sx={{ color: 'text.secondary', my: 3 }}>
-              RongTong Auto connects global buyers and dealers with China's most competitive vehicle
-              manufacturers — handling sourcing, compliance, shipping, and delivery end-to-end.
+              RongTong Auto connects global buyers and dealers with China&apos;s most competitive
+              vehicle manufacturers — handling sourcing, compliance, shipping, and delivery
+              end-to-end.
             </Typography>
 
             <Button

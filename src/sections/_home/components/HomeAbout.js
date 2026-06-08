@@ -80,15 +80,15 @@ export default function HomeAbout() {
 
           <Typography sx={{ color: 'text.secondary' }}>
             RongTong Auto was founded in Guangzhou in 2014 by a team of automotive professionals who
-            saw one thing clearly: China was building some of the world's most competitive vehicles,
-            and the world didn't know it yet.
-            <br />A decade later, we've helped dealers, fleet operators, and private buyers across
-            50+ countries access Chinese vehicles at factory-direct prices — navigating the language
-            barriers, regulatory complexities, and logistics so our clients don't have to. We're not
-            a marketplace.
+            saw one thing clearly: China was building some of the world&apos;s most competitive
+            vehicles, and the world didn&apos;t know it yet.
+            <br />A decade later, we&apos;ve helped dealers, fleet operators, and private buyers
+            across 50+ countries access Chinese vehicles at factory-direct prices — navigating the
+            language barriers, regulatory complexities, and logistics so our clients don&apos;t have
+            to. We&apos;re not a marketplace.
             <br />
-            We're a dedicated partner — with boots on the ground in China and a network built on
-            real manufacturer relationships, not middlemen.
+            We&apos;re a dedicated partner — with boots on the ground in China and a network built
+            on real manufacturer relationships, not middlemen.
           </Typography>
 
           <Button
