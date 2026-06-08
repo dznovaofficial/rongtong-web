@@ -14,6 +14,8 @@ import {
 } from '@mui/material';
 // hooks
 import useResponsive from 'src/hooks/useResponsive';
+// routes
+import { paths } from 'src/routes/paths';
 // assets
 import { Pattern01 } from 'src/assets/illustrations/pattern';
 // components
@@ -24,28 +26,48 @@ import { MotionViewport, varFade } from 'src/components/animate';
 
 const CONTENTS = [
   {
-    question: `What's in the product packages?`,
-    answer: `Curabitur nisi. Phasellus blandit leo ut odio. Donec posuere vulputate arcu. Donec mi odio, faucibus at, scelerisque quis, convallis in,`,
+    question: `What types of vehicles do you export?`,
+    answer: `We export a wide range of vehicles, including new and used cars, SUVs, trucks, and commercial vehicles. All cars meet international standards and undergo thorough inspection before shipment.`,
   },
   {
-    question: 'How can I upgrade my product plan?',
-    answer: `Curabitur nisi. Phasellus blandit leo ut odio. Donec posuere vulputate arcu. Donec mi odio, faucibus at, scelerisque quis, convallis in,`,
+    question: 'Which countries do you ship to?',
+    answer: `We export vehicles worldwide. Popular destinations include Europe, North America, the Middle East, Africa, and Southeast Asia. Shipping options and regulations vary by country, so please contact us for specific destinations.`,
   },
   {
-    question: 'Are design assets (Figma, Sketch, Adobe XD) included?',
-    answer: `Curabitur nisi. Phasellus blandit leo ut odio. Donec posuere vulputate arcu. Donec mi odio, faucibus at, scelerisque quis, convallis in,`,
+    question: 'How do I place an order?',
+    answer: `You can place an order by contacting us via our website, email, or phone. Once you provide the vehicle specifications and destination, we’ll provide a quotation and guide you through the purchase and export process.`,
   },
   {
-    question: 'Does this product support TypeScript?',
-    answer: `Curabitur nisi. Phasellus blandit leo ut odio. Donec posuere vulputate arcu. Donec mi odio, faucibus at, scelerisque quis, convallis in,`,
+    question: 'Are your vehicles inspected?',
+    answer: `Yes. Each vehicle undergoes a rigorous quality check, including engine performance, body condition, mileage verification, and compliance with international safety standards.`,
   },
   {
-    question: 'Can I use this template in commercial projects like a SaaS?',
-    answer: `Curabitur nisi. Phasellus blandit leo ut odio. Donec posuere vulputate arcu. Donec mi odio, faucibus at, scelerisque quis, convallis in,`,
+    question: 'Can you handle all shipping and documentation?',
+    answer: `Absolutely. We handle all shipping arrangements, including container booking, customs clearance, export documentation, and delivery to your port of choice.`,
   },
   {
-    question: 'How can I request support?',
-    answer: `Curabitur nisi. Phasellus blandit leo ut odio. Donec posuere vulputate arcu. Donec mi odio, faucibus at, scelerisque quis, convallis in,`,
+    question: 'How long does it take for a vehicle to arrive?',
+    answer: `Delivery times vary by destination. Generally, shipping takes between 15 to 60 days, depending on the port, customs procedures, and shipping method chosen.`,
+  },
+  {
+    question: 'Can I order a car that is not listed on your website?',
+    answer: `Yes. If you have a specific make, model, or configuration in mind, contact us. We can source vehicles according to your specifications.`,
+  },
+  {
+    question: 'What payment methods do you accept?',
+    answer: `We accept bank transfers (T/T). Details will be provided in your quotation.`,
+  },
+  {
+    question: 'Are there any restrictions on exporting cars from China?',
+    answer: `Some vehicles may have restrictions due to emissions standards, age, or local regulations in the destination country. We provide guidance to ensure compliance with international import laws.`,
+  },
+  {
+    question: 'How do I track my shipment?',
+    answer: `Once your vehicle is shipped, we provide tracking details so you can monitor its progress until it arrives at the port.`,
+  },
+  {
+    question: 'What makes your service different from other exporters?',
+    answer: `We specialize in reliable sourcing, strict quality checks, and full logistics support, ensuring a smooth, transparent, and safe export process for our clients worldwide.`,
   },
 ];
 
@@ -132,7 +154,10 @@ export default function HomeFAQs() {
                 size="large"
                 color="inherit"
                 variant="contained"
-                href="mailto:support@minimals.cc?subject=[Feedback] from Customer"
+                endIcon={<Iconify icon="carbon:launch" />}
+                target="_blank"
+                rel="noopener"
+                href={paths.social.whatsapp}
               >
                 Contact us
               </Button>

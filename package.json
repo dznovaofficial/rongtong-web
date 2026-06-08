@@ -1,8 +1,7 @@
 {
-  "name": "@zone/mui-kit-react",
-  "author": "Minimals",
-  "version": "2.0.0",
-  "description": "Next & JavaScript",
+  "name": "rongtong-web",
+  "author": "Dznova",
+  "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev -p 5002",
@@ -63,7 +62,13 @@
     "eslint-plugin-prettier": "^4.2.1",
     "eslint-plugin-react": "^7.32.2",
     "eslint-plugin-react-hooks": "^4.6.0",
+    "msw": "^2.13.5",
     "prettier": "^2.8.7",
     "typescript": "^5.0.2"
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
   }
 }

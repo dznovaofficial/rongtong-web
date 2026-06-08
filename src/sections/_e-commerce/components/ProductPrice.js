@@ -9,7 +9,7 @@ import { fCurrency } from 'src/utils/formatNumber';
 export default function ProductPrice({ price, priceSale = 0, sx, ...other }) {
   return (
     <Stack direction="row" sx={{ typography: 'subtitle2', ...sx }} {...other}>
-      {fCurrency(price)}
+      {`$${price}`}
 
       <Box
         component="span"
@@ -27,7 +27,7 @@ export default function ProductPrice({ price, priceSale = 0, sx, ...other }) {
 }
 
 ProductPrice.propTypes = {
-  price: PropTypes.number,
+  price: PropTypes.string,
   priceSale: PropTypes.number,
   sx: PropTypes.object,
 };

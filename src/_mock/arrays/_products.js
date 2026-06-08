@@ -4,31 +4,16 @@ import _mock from '../_mock';
 // ----------------------------------------------------------------------
 
 const NAME = [
-  'Apple iPhone',
-  'Samsung Galaxy',
-  'Nike Air Max',
-  'Adidas Ultraboost',
-  'Sony PlayStation',
-  'Microsoft Surface',
-  'Tesla Model S',
-  'Amazon Echo',
-  'Google Pixel',
-  'Bose QuietComfort',
-  'Canon EOS',
-  'HP Spectre',
-  'LG OLED',
-  'Rolex Submariner',
-  'Chanel No.5',
-  'Louis Vuitton Speedy',
-  'Gucci Ace',
-  'Ray-Ban Aviator',
-  'Herschel Little America',
-  'Le Creuset Dutch Oven',
-  'Yeti Tumbler',
-  'Patagonia Nano Puff',
-  'Lululemon Align Leggings',
-  'Allbirds Wool Runners',
+  'Geely Coolray',
+  'Livan X3 Pro',
+  'MG5',
+  'Roewe i5',
+  'Changan X5 Plus',
+  'GAC GS3',
+  'VW T-ROC',
 ];
+
+const PRICES = ['1XXXX', '7XXX', '7XXX', '6XXX', '8XXX', '8XXX', '1XXXX'];
 
 const CATEGORIES = [
   'Electronics',
@@ -128,7 +113,7 @@ export const _products = [...Array(24)].map((_, index) => ({
   inStock: 100,
   rating: _mock.number.rating(index),
   label: ['sale', 'new', 'sale', 'sale'][index] || '',
-  price: _mock.number.price(index),
+  price: PRICES[index],
   priceSale:
     [
       _mock.number.price(1),

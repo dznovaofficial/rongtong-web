@@ -26,10 +26,13 @@ const Meta = () => (
     <meta name="theme-color" content={palette('light').primary.main} />
     <meta
       name="description"
-      content="The ZONE is built on top of MUI, a powerful library that provides flexible, customizable, and easy-to-use components."
+      content="Professional China car exporter specializing in new and used vehicles, electric cars, wholesale automotive supply, and worldwide shipping to dealers and individual buyers."
     />
-    <meta name="keywords" content="react,material,kit,application,landing & corporate,template" />
-    <meta name="author" content="ZONE UI Kit" />
+    <meta
+      name="keywords"
+      content="RongTong, RongTong Auto, China car exporter, vehicle export China, buy cars from China, Chinese car supplier, electric vehicle exporter, EV export China, wholesale cars China, international vehicle shipping, used cars from China, new cars from China, BYD exporter, automotive export company, car shipping worldwide, vehicle sourcing China"
+    />
+    <meta name="author" content="Dznova" />
   </>
 );
 
