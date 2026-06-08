@@ -1,8 +1,7 @@
 {
-  "name": "@zone/mui-kit-react",
-  "author": "Minimals",
-  "version": "2.0.0",
-  "description": "Next & JavaScript",
+  "name": "rongtong-web",
+  "author": "Dznova",
+  "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev -p 5002",
